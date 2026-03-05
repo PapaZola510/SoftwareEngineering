@@ -11,11 +11,11 @@ Remaining projected development was finished at team members laptop for easier s
 Might add final 1.0 version if I remember to get it sent after instructor approval of our work and defense
 
 # Components
-Basic UI Structure
-Navigation and Interface Layout 
-Initial Submission Interface
+- Basic UI Structure
+- Navigation and Interface Layout 
+- Initial Submission Interface
 
 # USED
-PHP/LARAVEL
-HTML, CSS, AND BLADE 
-MYSQL
+- PHP/LARAVEL
+- HTML, CSS, AND BLADE 
+- MYSQL
